@@ -1,0 +1,3 @@
+Maximum: 9.0
+Minumun: 1.0
+Average: 4.5
