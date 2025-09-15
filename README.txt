@@ -1,5 +1,4 @@
-#Maya Ostiguy Hopp ID:40175258 
-#Nabila Tabassum ID:
+
 
 This file will explain how to run and test the programs out for the COEN 366 project.
 
@@ -58,4 +57,5 @@ Test programs:
  Bye:
  - This should close the connection between the server and client and terminate both scripts.
  - Messages on client and server should appear as well
+
  (bye)
